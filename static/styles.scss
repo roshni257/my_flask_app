@@ -1,0 +1,74 @@
+//colour variables
+$primary-color: #1e90ffff;
+$primary-hover-colour: #1c86eeff;
+$success-color: #32cd32ff;
+$success-hover-color: #2eb82eff;
+$title-color: #000000ff;
+$bg_color: #c5def7ff;
+
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    padding:0;
+    background-color: $bg_color;
+}
+
+.content{
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+
+    h1{
+        color: $primary-color;
+    }
+
+    h4{
+        color: $title-color;
+    }
+    table{
+        width: 100%;
+        margin-top:20px;
+        border-collapse: collapse;
+        th, td{
+            border: 1px solid #ddd;
+            padding: 10px;
+            th{
+                background-color: #f0f0f0;
+                color: #333;
+            }
+        }
+    }
+
+    a {
+        display:inline-block;
+        margin:3px;
+        padding: 8px 10px;
+        border-radius:20px;
+        background-color: $primary-color;
+        color: white;
+        text-decoration: none;
+        transition: background-color 0.3s ease;
+        &:hover{
+            background-color: $primary-hover-colour;
+        }
+    }
+    input{
+        padding:8px;
+        margin:5px; 
+        border: solid 1px;
+        border-radius: 5px;
+    }
+    #btn_add{
+        background-color: $success-color;
+        color: white;
+        border:none;
+        cursor:pointer;
+        &:hover{
+            background-color: $success-hover-color;
+        }
+    }
+}
